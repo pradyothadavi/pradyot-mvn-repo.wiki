@@ -1,0 +1,43 @@
+1. Create a repository on Github [ This repository would represent your artifact repository ]
+
+2. Clone the repository onto the machine created in Step 01
+    `git clone https://github.com/pradyothadavi/pradyot-mvn-repo.git`
+
+3. Create two directories
+       a) releases
+       b) snapshots
+    `cd pradyot-mvn-repo`
+    `mkdir releases`
+    `mkdir snapshots`
+
+4. The pom.xml of the artifact which you wish to host must specify the distribution management configuration as follows
+    `<distributionManagement>`
+      `<repository>`
+        `<id>repo</id>`
+        `<url>https://github.com/pradyothadavi/pradyot-mvn-repo/raw/master/releases</url>`
+      `</repository>`
+      `<snapshotRepository>`
+    	`<id>snapshot-repo</id>`
+    	`<url>https://github.com/pradyothadavi/pradyot-mvn-repo/raw/master/snapshots</url>`
+      `</snapshotRepository>`
+    `</distributionManagement>`
+
+5. Move to the folder from where you can deploy the artifact using maven. Now execute the following command
+   `mvn -DaltDeploymentRepository=snapshot-repo::default::file:<path_to>/pradyot-mvn-repo/snapshots clean deploy`
+
+6. Move to pradyot-mvn-repo, add and commit the changes. Push the changes to the master branch.
+    `git add .`
+    `git commit -m "Adding <artifact_name> <version>"`
+    `git push origin master`
+
+With the aforementioned steps completed successfully, Artifact Repository is ready for use.
+
+Now, in-order to use the artifacts hosted on the repository as dependencies in other application;include the following in the pom.xml of the application
+    `<repositories>`
+      `<repository>`
+        `<id>pradyot-mvn-repo-snapshots</id>`
+  	`<url>https://github.com/pradyothadavi/pradyot-mvn-repo/raw/master/snapshots</url>`
+      `</repository>`
+    `</repositories>`
+
+Under dependencies, specify the dependency of the artifact hosted on the repository.
