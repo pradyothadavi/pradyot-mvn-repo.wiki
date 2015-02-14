@@ -14,6 +14,10 @@ Maven is a Yiddish word which means accumulator of knowledge. It was originally 
 
 The entire process of build is simplified by maintaining the local cache of related dependencies in the system. Through the artifact information specified in the Project Object Model(pom), maven facilitates a quick and smooth build saving us the time and bandwidth on each build over a period of time.
 
+**What's POM?**
+
+POM is more like an instructor that helps you easily navigate and complete your tasks efficiently. A Project Object Model or POM is the fundamental unit of work in Maven. Maven, first looks into this file present in the current directory, to check for various artifacts. It gets the needed configuration information, then executes the goal. Some of the configuration that can be specified in the POM are the project dependencies, the plugins or goals that can be executed, the build profiles, the project version, description, developers, mailing lists and so on.
+
 **What's pradyot-mvn-repo?**
 
 This repository is a minified version of the maven repository!(That's where the page gets its name from!)
