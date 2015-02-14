@@ -1,4 +1,6 @@
-Ever faced crisis figuring out how to build a project with so many varied jar dependencies? If you've been in that situation, this page is for you to read on! Maven came into our lives and eased out many things for us. The maven repository itself is a collection of such varied artifacts helping us resolve all our jar-incompatibility issues with a simple and smart use of the pom.xml file. 
+Ever faced crisis figuring out how to build a project with so many varied jar dependencies? If you've been in that situation, this page is for you to read on! 
+
+Maven came into our lives and eased out many things for us. The maven repository itself is a collection of such varied artifacts helping us resolve all our jar-incompatibility issues with a simple and smart use of the pom.xml file. 
 
 **What's a repository?**                       
 
