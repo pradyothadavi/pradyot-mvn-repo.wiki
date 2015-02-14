@@ -1,4 +1,4 @@
-1. Create a repository on Github [ This repository would represent your artifact repository ]
+1. Create a repository on Github ( This repository would represent your artifact repository )
 
 2. Clone the repository onto the machine created in Step 01
     `git clone https://github.com/pradyothadavi/pradyot-mvn-repo.git`
